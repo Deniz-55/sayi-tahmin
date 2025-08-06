@@ -1,0 +1,29 @@
+# C derleme dosyaları
+*.exe
+*.o
+*.obj
+*.out
+*.a
+*.so
+*.dll
+
+# Debug dosyaları
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# IDE dosyaları
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Sistem dosyaları
+.DS_Store
+Thumbs.db
+
+# Geçici dosyalar
+*.tmp
+*.temp 
